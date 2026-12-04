@@ -17,7 +17,7 @@ production:
 ```
 mkdir /usr/local/src/redmine-4.1.0/git_repo
 cd /usr/local/src/redmine-4.1.0/git_repo
-git clone --mirror https://github.com/wocheon/6.Jenkins_mvn_build_test.git 
+git clone --mirror https://github.com/wocheon/jenkins-maven-build-test.git 
 ```
 
 ## 자동 업데이트 용 스크립트 파일 생성 

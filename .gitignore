@@ -29,7 +29,6 @@ build/
 # Preserve legacy artifacts moved by this reorganization until they are
 # replaced with reproducible dependency/build definitions.
 !examples/solr/solr_backup/solr_backup.env
-!examples/solr/solr_migration_scripts/test_solr_jdk18/SolrTest.class
 !examples/solr/solr_migration_scripts/test_solr_jdk18/lib/*.jar
 !docs/cicd/jenkins/Sample_warfile/*.war
 
